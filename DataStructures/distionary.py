@@ -123,9 +123,20 @@ for name,marks in d.items():
 print(top,high)"""
 
 
-d  = {"Ravi": 70,"abhishek":88,"rohan" : 12}
+# d  = {"Ravi": 70,"abhishek":88,"rohan" : 12}
+# for i in d:
+#     d[i]  =  d[i]  +5
+# print(d )
+
+d =  {'a': 10, 'b': 15, 'c': 20, 'd': 7}
+e = 0
+o = 0
 for i in d:
-    d[i]  =  d[i]  +5
-print(d )
+    if d[i] %2 ==0:
+        e += 1
+    else:
+        o += 1
+
+print(e,o)
 
     

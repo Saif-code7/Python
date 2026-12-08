@@ -3179,13 +3179,429 @@ obj = Vehicle()"""
 
 # print(ans)
 
-def find_keys_recursive(d):
-    res=[]
-    for key,val in d.items():
-        res.append(key)
-        if type(val)==dict:
+# def find_keys_recursive(d):
+#     res=[]
+#     for key,val in d.items():
+#         res.append(key)
+#         if type(val)==dict:
             
-            res+=find_keys_recursive(val)
+#             res+=find_keys_recursive(val)
         
-    return res   
-print(find_keys_recursive({'a': 1, 'b': {'c': 2, 'd': {'e': 3}}}))
+#     return res   
+# print(find_keys_recursive({'a': 1, 'b': {'c': 2, 'd': {'e': 3}}}))
+
+
+# d = {'name' : 'Rahul', 'age':20, 'city': 'Bhopal'}
+
+# for key, value in d.items():
+#     print(f"{key} -> {value}")
+# arr = [10,5,20,8,15,20]
+"""l = float("-inf")
+sl = float("-inf")
+
+for i in range(len(arr)):
+    if arr[i] > l :
+        sl= l 
+        l = arr[i]
+
+    elif arr[i] > sl and arr[i] != l:
+        sl = arr[i]
+
+print(sl)"""
+
+# 2nd method
+"""max = 0 
+for i in arr:
+    if i > max:
+        max = i
+arr.remove(max)
+secmax =0
+for i in arr:
+    if i > secmax and i != max:
+        secmax = i
+print(secmax)"""
+
+
+"""
+arr = [1,3,1,0,10,0]
+for i in range(len(arr)):
+    if arr[i] == 0:
+        a1 = arr.pop(i)
+        arr.append(a1)
+
+print(arr)
+"""
+
+    # 2nd way
+"""arr = [1,3,1,0,10,0]
+ans = []
+count = 0
+for i in range(len(arr)):
+    if arr[i] == 0:
+        count += 1
+
+    else:
+        ans.append(arr[i])
+
+for i in range(count):
+    ans.append(0)
+"""
+# print(arr)
+# same key add value 
+"""dic1 = {"a":10}
+dic2 = {"a":10,"b":20}
+ans = {}
+for i in dic2:
+    if i in dic1:
+            dic2[i] = dic1[i] + dic2[i]
+
+print(dic2)
+    
+# """
+
+# l = [10,20,30,40,50,60,70,80]
+# l2 = []
+# for i in range(len(l)-1,-1,-1):
+#     l2.append(l[i])
+
+# print(l2)
+
+# arr = [12, 5, 23, 8, 17]
+# minn = arr[0]
+# for i in arr:
+#     if i < minn:
+#         minn = i
+# print(minn)
+
+# arr =  [10, -5, 20, -8, 0, 7]
+# c_p = 0
+# c_n = 0
+# for i in arr:
+#     if i > 0:
+#         c_p += 1
+#     elif i < 0:
+#         c_n += 1
+# print(c_p , c_n)
+# arr =[10, 20, 30, 40]
+# t = 0
+# for i in arr:
+#     t += i
+# print(t/len(arr))
+
+# Input = [2, 4, 2, 6, 2, 8]
+
+# Number = 2
+# c = 0
+# for i in Input:
+#     if i == Number:
+#         c += 1
+# print(c)
+
+# arr = [10, 20, 30, 40, 50, 60]
+# ans = []
+# for i in range(len(arr)):
+#     if i %2 ==0:
+#         ans.append(arr[i])
+# print(ans)
+
+# arr =[10, 25, 15, 40, 30]
+# l = float("-inf")
+# sl = float("-inf")
+# for i in arr:
+#     if i > l:
+#         sl = l
+#         l  = i
+#     elif i > sl and i != l:
+#         sl = i
+# print(sl)
+
+# arr = [10, -5, 20, -8, 7]
+# for i in range(len(arr)):
+#     if arr[i] < 0 :
+#         arr[i] = 0
+# print(arr)
+
+# arr = [10, 20, 30, 40]
+# t = 0
+# for i in arr:
+#     t += i
+# print(t)
+# print("PROGRAM STARTED")
+# arr  =[1, 2, 3, 4, 5, 6]
+# l_evn = []
+# l_odd = []
+# for i in arr:
+#     if i%2 ==0:
+#         l_evn.append(i)
+#     else :
+#         l_odd.append(i)
+# print(l_evn , l_odd)
+
+# arr = [1, 2, 3, 2, 4, 1, 5]
+# l2 = []
+# for i in range(len(arr)):
+#     if arr[i] not in l2:
+#         l2.append(arr[i])
+# print(l2)
+# arr=  [10, 20, 30, 40, 50]
+# arr[0] , arr[len(arr)-1] = arr[len(arr)-1],arr[0]
+# print(arr)
+"""
+arr  = [15, 5, 20, 8, 12]
+minn = float("inf")
+for i in arr:
+    if i < minn:
+        minn = i
+arr.remove(minn)
+# print(arr)
+secmin = float("inf")
+for i in arr:
+    if i <secmin:
+        secmin = i
+print(secmin)
+"""
+
+# arr = [2, 3, 4, 5]
+# p = 1
+# for i in arr:
+#      p*= i
+# print(p)
+# arr  = [10, 25, 15, 40, 30]
+# Number =  20
+# count = 0
+# for i in arr:
+#     if i > Number:
+#         count += 1
+# print(count)
+
+# l1 =  [1, 2, 3] 
+# l2 = [4, 5, 6]
+# l1.extend(l2)
+# print(l1)
+
+# arr = [1, 2, 4, 5]
+# n = len(arr) + 1
+# og_sum = n*(n+1)//2
+# # print(og_sum)
+# real_sum = 0
+# for i in arr:
+#     real_sum += i
+# print( og_sum-real_sum )
+
+arr  = [10, 20, 30, 40, 50]
+# count = 0
+# for i in range(1,len(arr)):
+#     if arr[i] > arr[i-1]:
+#         count += 1
+# if count == len(arr) - 1:
+#     print("list is sorted")
+# else:
+#     print("not")
+
+# is_sorted = True
+# for i in range(1,len(arr)):
+#     if arr[i] < arr[i-1]:
+#         is_sorted = False
+#         break
+# if is_sorted:
+#     print("soted")
+# else:
+#     print("not")
+    
+# arr = [2, 3, 15, 15, 3, 2]
+# is_palin = True
+# n = len(arr)
+# for i in range((len(arr)//2)):
+#     if arr[i] != arr[n - i -1]:
+#         is_palin =False
+# if is_palin:
+#     print("palindrome")
+# else:
+#     print("not")
+
+# arr = [2, 4, 3, 5, 7, 8]
+# target = 10
+# n = len(arr)
+# for i in range(n):
+#     for j in range(i+1,n):
+#         if arr[i] + arr[j] == target:
+#             print(f"({arr[i]} , {arr[j]})")
+
+# arr = [10, 20, 30, 40, 50]
+# n = len(arr)
+# sub = [20, 30, 40]
+# m = len(sub)
+
+# for i in range(n-m +1):
+#     if arr[i:i+m] == sub:
+#         print("sublist found")
+#         break
+
+# else:
+#     print("not forund")
+
+# arr1 = [1, 4, 7, 10]
+# arr2 = [2, 3, 8, 9]
+# n1 = len(arr1)
+# n2 = len(arr2)
+# ans = []
+
+# i = 0
+# j =0
+
+# while i < n1 and j < n2:
+#     if arr1[i] < arr2[j]:
+#         ans.append(arr1[i])
+#         i += 1
+#     else:
+#         ans.append(arr2[j])
+#         j += 1
+
+# while i < n1:
+#     ans.append(arr1[i])
+#     i += 1
+
+# while j < n2:
+#     ans.append(arr2[j])
+#     j += 1
+# print(ans)
+
+# d = {'name': 'Rahul', 'age': 20}
+# d['age'] = 21
+# print(d)
+
+# d =  {'name': 'Rahul', 'age': 20, 'city': 'Bhopal'}
+# del d['city']
+# print(d)
+# d = {'name': 'Rahul', 'age': 20, 'city': 'Bhopal'}
+# for i in d:
+#     print(i)
+
+# d = {'a': 10, 'b': 20, 'c': 30}
+# summ = 0
+# for i in d.values():
+#     summ += i
+# print(summ)
+
+# d = {'a': 10, 'b': 25, 'c': 15, 'd': 40}
+# large = 0
+# for i in d:
+#     if d[i] > large:
+#         large = d[i]
+# print(large) 
+# d = {'a': 10, 'b': 20, 'c': 30}
+# for i in d:
+#     if d[i] == 20:
+#         print(i)
+
+# d = {'a': 10, 'b': 20, 'c': 30}
+# for i in d:
+#     d[i] += 5
+# print(d)
+
+# d = {'a': 10, 'b': 25, 'c': 15, 'd': 40}
+# target = 20
+# count = 0 
+# for i in d:
+#     if d[i] > target:
+#         count += 1
+# print(count)
+
+# Keys =  ['a', 'b', 'c']
+# Values =  [10, 20, 30]
+# d = {}
+# for i , j in zip(Keys , Values):
+#     d[i] = j
+# print(d)
+
+# arr = [1, 2, 3, 4, 5]
+# for i in range(len(arr)):
+#     if arr[i] %2 ==0:
+#         arr[i] = 0
+# print(arr)
+
+
+"""def solve(input):
+    data = list(map(int, input.split()))
+
+    n = data[0]
+    numbers = data[1:n+1]
+    x = data[n+1]
+
+    if x in numbers:
+        numbers.remove(x)
+
+    print(*numbers)"""
+
+
+# l = [10 ,20, 30, 40, 50]
+# summ = 0
+# for i in range(len(l)):
+#     summ += l[i]
+
+# avg = summ//len(l)
+# count = 0
+# for i in l:
+#     if i > avg:
+#         count += 1
+# print(count)
+
+
+arr = [1 ,2 ,2 ,3 ,4 ,4 ,5]
+ans = []
+
+# for i in arr:
+#     if i not in ans:
+#         ans.append(i)
+# print(ans)
+
+# freq = {}
+# for i in arr:
+#     freq[i] = freq.get(i,0) + 1
+
+# for i , j in freq.items():
+#     if j == 1:
+#         ans.append(i)
+# print(ans)
+
+
+d = {'a': 1, 'b': {'c': 2, 'd': {'e': 3}}}
+ans = []
+count = 0
+    for key , val in d.items():
+        res.append(key)
+        count += 1
+        if type (val) == dict:
+            count += count_key_value_pairs(val)
+
+    return count
+res = []
+    for key , val in d.items():
+        res.append(key)
+        if type(val) == dict:
+            res += find_keys_recursive(val)
+
+    return res
+
+res = {}
+    for d in dict_list:
+        for key , val in d.items():
+            if key not in res:
+                res[key] = [val]
+            else:
+                res[key].append(val)
+
+    return res
+
+ans ={}
+    while len(ans) < len(data):
+        minn = float("+inf")
+        for i in data:
+            if i not in ans and data[i] < minn:
+                minn = data[i]
+
+        for i , j in data.items():
+            if  j == minn:
+                ans[i] = j
+
+    return ans

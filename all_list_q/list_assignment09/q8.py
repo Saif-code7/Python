@@ -14,4 +14,4 @@ l = [10, 20, 30, 40]
 summ = 0
 for i in l:
     summ = summ +i
-print(sum)
+print(summ)
